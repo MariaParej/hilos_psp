@@ -1,0 +1,13 @@
+# Ignorar archivos compilados de Java
+*.class
+
+# Ignorar carpetas de configuración de VS Code
+.settings/
+.bin/
+.classpath
+.project
+
+# Ignorar carpetas de compilación comunes
+bin/
+out/
+target/
